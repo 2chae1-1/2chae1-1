@@ -6,6 +6,8 @@
 
 ## `01 /` JOURNEY
 
+**Kyung Hee University** · Department of Artificial Intelligence  
+**Hyundai AI Insight Campus** · On-Device AI
 
 
 <br>
