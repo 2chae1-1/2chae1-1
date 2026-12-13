@@ -21,8 +21,6 @@ On-device hand-pinch detection with replay-fine-tuned YOLO11n-seg (320×320, INT
 **[KHU BUS](https://github.com/dhtmddn04/designthinking)** <sub>[Main] · Team Lead</sub><br>
 Campus bus-or-walk recommendations with Flutter and Express/MySQL, plus YOLOv8n webcam-based queue detection.
 
-**[Summer Night Campsite 3D Scene](https://github.com/2chae1-1/computer-graphics-final-project)** <sub>[Sub]</sub><br>
-C++/OpenGL scene with lighting and shading, midpoint subdivision, and vertex-clustering simplification.
 
 <br>
 
