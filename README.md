@@ -17,8 +17,8 @@
 **[StillSafe](https://github.com/SeungEEE/still-safe)** <sub>[Main] · Pi A Lead (`hand/`)</sub><br>
 On-device hand-pinch detection with replay-fine-tuned YOLO11n-seg (320×320, INT8) on Sony IMX500 + Raspberry Pi 4. Uses bilinear interpolation over a 3×3 pan/tilt grid for danger zones and sends real-time MQTT signals to the central controller.
 
-**[openpi0.5 Lightweighting](https://github.com/2chae1-1/openpi0.5)** <sub>[Main]</sub><br>
-π₀.₅ VLA compression experiments: W8A8/INT8 quantization (`quantization/w8a8-setup`, `handoff/libero-w8a8`), structured FFN pruning (`pruning/structured-ffn`, `experiment/ffn-layer-sensitivity`), and vision token compression (`experiment/siglip-visionzip`, `token-compression/vision-pooling`).
+**[π0.5 Efficient VLA](https://github.com/2chae1-1/pi05-efficient-vla)** <sub>[Main]</sub><br>
+Model compression and inference optimization for OpenPI π0.5 through W8A8 quantization, structured FFN pruning, and input token optimization (camera skipping, language padding trimming, and VisionZip). Evaluated inference latency and task success in LIBERO with CPU–GPU split inference.
 
 **[KHU BUS](https://github.com/dhtmddn04/designthinking)** <sub>[Main] · Team Lead</sub><br>
 Campus bus-or-walk recommendations with Flutter and Express/MySQL, plus YOLOv8n webcam-based queue detection.
